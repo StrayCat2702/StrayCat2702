@@ -29,6 +29,11 @@ Je me forme à l'administration systèmes et réseaux, avec un intérêt particu
 | **Code** | Python · HTML/CSS · Arduino |
 | **Outils** | Git · CLI Linux |
 
+### Projets
+
+- [**Site-Web-Valorant**](https://github.com/StrayCat2702/Site-Web-Valorant) · site web dédié au jeu Valorant (HTML/CSS)
+- **Lab Kali Linux** · machine virtuelle VirtualBox pour apprendre la cybersécurité
+
 ### Certifications
 
 - Cisco · CCNA : Introduction to Networks
